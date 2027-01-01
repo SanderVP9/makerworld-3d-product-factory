@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.tmp
+.venv/
+.env
+.claude/settings.local.json
+CLAUDE.local.md
+docs/bron/_tijdelijk.html
+Thumbs.db
+desktop.ini

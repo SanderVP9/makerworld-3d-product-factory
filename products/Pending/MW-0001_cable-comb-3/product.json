@@ -1,0 +1,75 @@
+{
+  "id": "MW-0001",
+  "slug": "cable-comb-3",
+  "title": "Kabelkam voor 3 kabels",
+  "idea": "Technische test: houdt drie kabels tot 5 mm op vaste afstand. Plat te printen zonder support.",
+  "created": "2027-01-01T14:40:41+01:00",
+  "version": 1,
+  "qc": {
+    "version": 1,
+    "run": 2,
+    "passed": true,
+    "stl": "STL/cable-comb-3_v01.stl",
+    "stl_sha256": "a87ce36ee5206a0277a7988ae15dfa8366e4ddc59e759878e797a304a618b199",
+    "filament_g": 1.71,
+    "print_minutes": 4.4,
+    "printer": "Bambu Lab P1S",
+    "size_mm": [
+      6.0,
+      12.0,
+      39.0
+    ],
+    "volume_mm3": 2111.1
+  },
+  "frozen": {
+    "1": {
+      "CAD/cable-comb-3_v01.f3d": "9293fb912bf4ec84763c47dcbfbc773a5dda03f2595287218fe94f2fe9ea7c08",
+      "CAD/cable-comb-3_v01.step": "496f602e4f39e34f473873cb375957752c2c1d3356ae9ce2233322c254127360",
+      "CAD/cable-comb-3_v01_build.py": "ae5535b132b017e43a12a72d51554e4dde3d55d1d7be852458865bade63b3fdc",
+      "docs/cable-comb-3_v01_beschrijving.md": "322e9f0d869d8f12c9d34b86c4bfd501a11e6d5ac8193cd3e4be5f1a54c00f3e",
+      "docs/cad_report_cable-comb-3_v01.json": "261b23c9e7afd360108cc5818baab25a415b4427218fa9d0c1153a3f8a7adb6a",
+      "docs/qc_cable-comb-3_v01_r01.json": "7503566b3579bc9ef3490a56fe482e70b750a72585415c7fb510e039663c027f",
+      "docs/slicetest_cable-comb-3_v01_r01.3mf": "c4caee3738d6cd0786135d82300169a27a9f150a04a07abf024d8fb820f8dfa5",
+      "renders/cable-comb-3_v01_front.png": "439ec803ce94d12605d006ac9308085d8068373382dd8ed9ad288c81892638de",
+      "renders/cable-comb-3_v01_iso.png": "470b1a43e55d0153d7a0d3c44fbbed0a1b0672503e8575ab2478c6c55f9eebae",
+      "renders/cable-comb-3_v01_top.png": "25ed461f6dd60858d7ac6bb44f6b64d9592166a1b6c34976e583d155c41fef09",
+      "STL/cable-comb-3_v01.3mf": "2004dd3d4613a70d84a2384a826e00c48cdef5d39a9400c064992e785a86dea9",
+      "STL/cable-comb-3_v01.stl": "a87ce36ee5206a0277a7988ae15dfa8366e4ddc59e759878e797a304a618b199",
+      "docs/qc_cable-comb-3_v01_r02.json": "b20e247fd2c2ae5a9f1fbb0dd2cc63d866672d273ebb42330cd0ab1fc8e4d4ef",
+      "docs/slicetest_cable-comb-3_v01_r02.3mf": "d9db0c135f367fb67ecad17d47ffd4fb742682f15ccb540de9e02ab89b21a01d"
+    }
+  },
+  "approval": null,
+  "url": null,
+  "events": [
+    {
+      "at": "2027-01-01T14:40:41+01:00",
+      "version": 1,
+      "text": "Aangemaakt"
+    },
+    {
+      "at": "2027-01-01T14:42:04+01:00",
+      "version": 1,
+      "text": "Kwaliteitscontrole r01: geslaagd"
+    },
+    {
+      "at": "2027-01-01T14:43:03+01:00",
+      "version": 1,
+      "text": "Versie bevroren (12 bestanden)"
+    },
+    {
+      "at": "2027-01-01T14:50:05+01:00",
+      "version": 1,
+      "text": "Gemarkeerd als technische test; printer in configuratie gecorrigeerd naar P1S"
+    },
+    {
+      "at": "2027-01-01T14:50:07+01:00",
+      "version": 1,
+      "text": "Kwaliteitscontrole r02 (Bambu Lab P1S): geslaagd"
+    }
+  ],
+  "kind": "test",
+  "category": "kabelbeheer",
+  "difference": null,
+  "physical": null
+}

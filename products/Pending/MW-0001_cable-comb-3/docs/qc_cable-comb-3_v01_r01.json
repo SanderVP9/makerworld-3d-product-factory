@@ -1,0 +1,96 @@
+{
+  "id": "MW-0001",
+  "version": 1,
+  "run": 1,
+  "at": "2027-01-01T14:42:04+01:00",
+  "passed": true,
+  "checks": [
+    {
+      "check": "bestand CAD/cable-comb-3_v01.f3d",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand CAD/cable-comb-3_v01.step",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand STL/cable-comb-3_v01.stl",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand renders/cable-comb-3_v01_iso.png",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand docs/cad_report_cable-comb-3_v01.json",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "mesh waterdicht",
+      "ok": true,
+      "detail": "0 open of dubbele randen, 0 omgekeerd, 604 driehoeken"
+    },
+    {
+      "check": "volume positief",
+      "ok": true,
+      "detail": "2111.1 mm3"
+    },
+    {
+      "check": "past op bed",
+      "ok": true,
+      "detail": "[39.0, 12.0, 6.0] mm"
+    },
+    {
+      "check": "vlak contact met bed",
+      "ok": true,
+      "detail": "352 mm2"
+    },
+    {
+      "check": "printbaar zonder support",
+      "ok": true,
+      "detail": "0.0 mm2 steiler dan 45 graden"
+    },
+    {
+      "check": "wanddikte (steekproef)",
+      "ok": true,
+      "detail": "kleinste gemeten 3.51 mm"
+    },
+    {
+      "check": "losse delen gelijk aan CAD",
+      "ok": true,
+      "detail": "STL 1, CAD 1"
+    },
+    {
+      "check": "STL gelijk aan CAD (schaal/volume)",
+      "ok": true,
+      "detail": "0.032% verschil"
+    },
+    {
+      "check": "CAD-tijdlijn gezond",
+      "ok": true,
+      "detail": "geen fouten"
+    },
+    {
+      "check": "slicet in Bambu Studio",
+      "ok": true,
+      "detail": "Bambu Lab A1 mini 0.4 nozzle, 5.3 min, meldingen: ['not_support_traditional_timelapse', 'not_support_traditional_timelapse']"
+    },
+    {
+      "check": "filamentzuinig",
+      "ok": true,
+      "detail": "1.72 g"
+    }
+  ],
+  "filament_g": 1.72,
+  "print_minutes": 5.3,
+  "support_used": "false",
+  "warnings": [
+    "not_support_traditional_timelapse",
+    "not_support_traditional_timelapse"
+  ]
+}

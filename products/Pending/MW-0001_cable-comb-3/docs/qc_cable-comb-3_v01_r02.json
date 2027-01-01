@@ -1,0 +1,147 @@
+{
+  "id": "MW-0001",
+  "version": 1,
+  "run": 2,
+  "at": "2027-01-01T14:50:07+01:00",
+  "passed": true,
+  "technical_status": "Technisch gecontroleerd",
+  "physical_status": "Nog niet fysiek getest",
+  "checks": [
+    {
+      "check": "originaliteit",
+      "ok": null,
+      "detail": "technische test, niet beoordeeld en niet publiceerbaar"
+    },
+    {
+      "check": "bestand CAD/cable-comb-3_v01_build.py",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand CAD/cable-comb-3_v01.f3d",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand CAD/cable-comb-3_v01.step",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand STL/cable-comb-3_v01.stl",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand renders/cable-comb-3_v01_iso.png",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "bestand docs/cad_report_cable-comb-3_v01.json",
+      "ok": true,
+      "detail": "aanwezig"
+    },
+    {
+      "check": "mesh waterdicht",
+      "ok": true,
+      "detail": "0 open of dubbele randen, 0 omgekeerd, 604 driehoeken"
+    },
+    {
+      "check": "volume positief",
+      "ok": true,
+      "detail": "2111.1 mm3"
+    },
+    {
+      "check": "past op bed",
+      "ok": true,
+      "detail": "[39.0, 12.0, 6.0] mm, ruimte [246.0, 246.0, 250.0] mm"
+    },
+    {
+      "check": "geen bijna-kopie van eigen product",
+      "ok": true,
+      "detail": "maat en volume wijken af van alle andere"
+    },
+    {
+      "check": "vlak contact met bed",
+      "ok": true,
+      "detail": "352 mm2"
+    },
+    {
+      "check": "printbaar zonder support",
+      "ok": true,
+      "detail": "0.0 mm2 steiler dan 45 graden"
+    },
+    {
+      "check": "wanddikte (steekproef)",
+      "ok": true,
+      "detail": "kleinste gemeten 3.51 mm"
+    },
+    {
+      "check": "losse delen gelijk aan CAD",
+      "ok": true,
+      "detail": "STL 1, CAD 1"
+    },
+    {
+      "check": "STL gelijk aan CAD (schaal/volume)",
+      "ok": true,
+      "detail": "0.032% verschil"
+    },
+    {
+      "check": "CAD-tijdlijn gezond",
+      "ok": true,
+      "detail": "geen fouten"
+    },
+    {
+      "check": "parametrisch ontworpen",
+      "ok": true,
+      "detail": "9 parameters"
+    },
+    {
+      "check": "schetsen volledig vastgelegd",
+      "ok": null,
+      "detail": "niet vastgelegd in dit oudere rapport"
+    },
+    {
+      "check": "slicet in Bambu Studio",
+      "ok": true,
+      "detail": "1 plaat, meldingen: geen"
+    },
+    {
+      "check": "juist printprofiel",
+      "ok": true,
+      "detail": "Bambu Lab P1S 0.4 nozzle | 0.20mm Standard @BBL X1C | Bambu PLA Basic @BBL P1S 0.4 nozzle"
+    },
+    {
+      "check": "gewicht en materiaalverbruik",
+      "ok": true,
+      "detail": "1.71 g, 0.56 m PLA"
+    },
+    {
+      "check": "printtijd",
+      "ok": true,
+      "detail": "4.4 min (schatting Bambu Studio)"
+    },
+    {
+      "check": "geen supports nodig",
+      "ok": true,
+      "detail": "met automatische supports aan maakt Bambu Studio 0 supportdelen"
+    }
+  ],
+  "plates": 1,
+  "filament_g": 1.71,
+  "filament_m": 0.56,
+  "materials": [
+    "PLA"
+  ],
+  "print_minutes": 4.4,
+  "support_sections": 0,
+  "outside_bed": false,
+  "slicer_warnings": [],
+  "printer_profile": "Bambu Lab P1S 0.4 nozzle",
+  "process_profile": "0.20mm Standard @BBL X1C",
+  "filament_profile": [
+    "Bambu PLA Basic @BBL P1S 0.4 nozzle"
+  ],
+  "support_sections_if_enabled": 0
+}
