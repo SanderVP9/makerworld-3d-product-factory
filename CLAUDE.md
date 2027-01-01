@@ -31,12 +31,13 @@ config/factory.json        printer, profielen en limieten
 docs/QUALITY_CONTROL.md    controleproces
 tools/factory.py           producten, versies, statussen, geschiedenis
 tools/qc.py                automatische controle en proefslice
+tools/render.py            studiorender uit de STL, voor bij de printfoto's
 tools/fusion/export_product.py   export, draait binnen Fusion
 products/<Status>/MW-0001_slug/
     product.json   status van versie, QC, akkoord en logboek (alleen via tools wijzigen)
     CAD/           <slug>_vNN_build.py, .f3d, .step
     STL/           <slug>_vNN.stl, .3mf
-    renders/       beelden uit Fusion
+    renders/       beelden uit Fusion en studiorenders
     photos/        foto's van de echte print, door de gebruiker
     docs/          beschrijving, CAD-rapport, QC-rapporten, proefslice
 ```
@@ -93,7 +94,10 @@ De mapstatussen:
    Test eerst bouwen en parameters wijzigen, en exporteer pas als het model goed is.
 6. Volgorde is vast: parametrisch in Fusion, dan STL, dan echt slicen in Bambu Studio.
    `python tools/qc.py <id>` controleert dat, plus gewicht, materiaal, printtijd en supports. Daarna de visuele stap uit docs/QUALITY_CONTROL.md.
-7. Schrijf `docs/<slug>_vNN_beschrijving.md`: doel, maten, printinstellingen, wat niet getest is,
+7. Maak de studiorenders met `python tools/render.py <id> --color <kleur van het filament>` en bekijk ze.
+   Gebruik hiervoor geen AI-beeldgenerator: de render moet uit de STL zelf komen. Een render is een extra
+   afbeelding, nooit een foto van een print. Zet renders niet in `photos/`.
+   Schrijf `docs/<slug>_vNN_beschrijving.md`: doel, maten, printinstellingen, wat niet getest is,
    en een concepttekst voor MakerWorld.
 8. `python tools/factory.py freeze <id>`. Fout gevonden na bevriezen: `newversion <id> --reason "..."`.
 9. Leg render, beide teststatussen, gewicht, printtijd, originaliteit en twijfelpunten voor aan de gebruiker. Stop hier.

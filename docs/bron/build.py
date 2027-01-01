@@ -100,6 +100,7 @@ TREE='''<div class="tree"><pre>MakerWorld-AI
 ├── tools                         <i>de Python-scripts</i>
 │   ├── factory.py
 │   ├── qc.py
+│   ├── render.py
 │   └── fusion
 │       └── export_product.py
 └── products
@@ -108,7 +109,7 @@ TREE='''<div class="tree"><pre>MakerWorld-AI
     │       ├── product.json      <i>de administratie van dit product</i>
     │       ├── CAD               <i>bouwscript, .f3d en .step</i>
     │       ├── STL               <i>.stl en .3mf</i>
-    │       ├── renders           <i>beelden uit Fusion</i>
+    │       ├── renders           <i>Fusion-beelden en renders</i>
     │       ├── photos            <i>jouw foto's van de echte print (nu leeg)</i>
     │       └── docs              <i>beschrijving, rapporten en proefslices</i>
     ├── <b>Approved</b>                  <i>nu leeg</i>
@@ -145,7 +146,7 @@ figure{margin:4mm 0 6mm;break-inside:avoid;text-align:center}figure img{border-r
 '''
 def page(nums):
     t='<section class="toc chap"><h1>Inhoud</h1>'+''.join(f'<a class="l{l}" href="#{i}">'+(f'<span class="n">{n}</span>' if l==1 else '')+f'<span>{x}</span><span>{nums.get(i,"")}</span></a>' for l,i,n,x in toc)+'</section>'
-    cover='<div class="cover"><img src="img/cable-comb-3_v01_iso.png"><div><h1>MakerWorld<br>3D Product Factory</h1><p>Gebruikershandleiding</p><p class="m">Van idee naar geprint product, met Claude, Fusion en de Bambu Lab P1S</p><p class="m">Versie 1.0.0, januari 2027</p></div></div>'
+    cover='<div class="cover"><img src="img/cable-comb-3_v01_iso.png"><div><h1>MakerWorld<br>3D Product Factory</h1><p>Gebruikershandleiding</p><p class="m">Van idee naar geprint product, met Claude, Fusion en de Bambu Lab P1S</p><p class="m">Versie 1.1.0, januari 2027</p></div></div>'
     return f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><title>MakerWorld 3D Product Factory: gebruikershandleiding</title><style>{CSS}</style></head><body>{cover}{t}{BODY}</body></html>'
 with sync_playwright() as pw:
     br=pw.chromium.launch(channel='chrome'); pg=br.new_page(); nums={}

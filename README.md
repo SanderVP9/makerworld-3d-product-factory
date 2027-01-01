@@ -8,6 +8,7 @@ Laat Claude originele 3D-modellen ontwerpen in Autodesk Fusion, controleren met 
 
 - Nieuwe modellen parametrisch tekenen in Fusion, via de Fusion MCP-koppeling.
 - F3D, STEP, STL, 3MF en renders exporteren zonder bestaande bestanden te overschrijven.
+- Nette studiorenders maken uit de STL, voor bij je printfoto's op MakerWorld.
 - Geometrie, maten, wanddikte, overhang en supports controleren.
 - Gewicht en printtijd berekenen met een echte proefslice in Bambu Studio.
 - Producten en versies bijhouden in Pending, Approved, Published en Archive.
@@ -18,6 +19,18 @@ De fabriek uploadt niets naar MakerWorld. Printen, testen, fotograferen en publi
 ## Stand van het project
 
 Versie 1.0.0 bevat één product: een kabelkam als technische test. Die is **technisch gecontroleerd**, maar **nog niet fysiek getest**. Er is nog geen echt product door de volledige route gegaan. De actuele stand staat in [PROJECT_HISTORY.md](PROJECT_HISTORY.md).
+
+## Renders voor MakerWorld
+
+![Studiorender van de kabelkam](products/Pending/MW-0001_cable-comb-3/renders/cable-comb-3_v01_studio_hero_blauw.png)
+
+Eén commando maakt vier beelden van 1600 x 1200 pixels in de map `renders` van het product:
+
+```powershell
+python tools\render.py MW-0001 --color blauw
+```
+
+Dit heeft geen Fusion, Claude of AI-beeldgenerator nodig, alleen Python en numpy. Het werkt dus ook als je een andere AI gebruikt, of geen. De render komt rechtstreeks uit de STL. Het is geen foto: gebruik hem als extra afbeelding naast de foto's van je echte print.
 
 ## Wat heb je nodig?
 
@@ -84,11 +97,12 @@ Werkt alles? Volg dan [QUICK_START.md](docs/QUICK_START.md).
 
 ```text
 CLAUDE.md             werkafspraken voor Claude
+AGENTS.md             verwijzing voor andere AI's
 PROJECT_HISTORY.md    overzicht van producten en logboek
 config/               printer, profielen en limieten
 docs/                 handleidingen
 products/             producten per status
-tools/                productbeheer, controle en Fusion-export
+tools/                productbeheer, controle, renders en Fusion-export
 ```
 
 ## Bekende beperkingen

@@ -16,3 +16,7 @@ jobs:
         run: python tools/factory.py verify
       - name: Producten tonen
         run: python tools/factory.py list
+      - name: Render proberen
+        run: |
+          python -m pip install -r requirements.txt
+          python tools/render.py --stl products/Pending/MW-0001_cable-comb-3/STL/cable-comb-3_v01.stl --out "$env:RUNNER_TEMP/proef.png" --size 200x150 --samples 4

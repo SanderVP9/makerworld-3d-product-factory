@@ -37,6 +37,8 @@ Bekijk de renders, het gewicht, de printtijd en wat nog niet getest is. Gebruik 
 - **Aanpassen:** "Maak een nieuwe versie van [productnummer] waarin [wijziging]. Behoud de oude versie."
 - **Stoppen:** "Stop met [productnummer] en zet het in Archive."
 
+Voor nette plaatjes bij je publicatie vraag je: "Maak studiorenders van [productnummer] in [kleur]." Dat zijn extra afbeeldingen, geen vervanging voor foto's van de echte print.
+
 ## 5. Print en test
 
 1. Open in Bambu Studio het nieuwste `slicetest_...3mf` uit de map `docs` van het product.

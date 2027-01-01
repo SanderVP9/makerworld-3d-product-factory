@@ -27,6 +27,12 @@ Vervang `[productnummer]` door het nummer dat Claude noemt, zoals `MW-0001`. Tek
 | Maak een nieuwe versie van [productnummer] waarin [wijziging]. Behoud de oude versie. | Nieuwe versie met nieuwe bestanden. De huidige versie moet bevroren zijn en in Pending staan |
 | Stel drie verbeteringen voor waarmee [productnummer] minder filament gebruikt. Voer nog niets uit. | Alleen advies |
 
+### Renders maken
+
+| Zeg tegen Claude (of een andere AI) | Wat er gebeurt |
+|---|---|
+| Maak studiorenders van MW-0001 in [kleur]. | Vier beelden uit de STL in de map `renders`, als extra bij je printfoto's |
+
 ### Product controleren
 
 | Zeg tegen Claude | Wat er gebeurt |
@@ -96,6 +102,18 @@ De kabelkam opnieuw controleren. Dit voegt een rapport en proefslice toe:
 
 ```powershell
 python tools\qc.py MW-0001
+```
+
+Studiorenders maken (kleuren: blauw, oranje, rood, groen, geel, wit, grijs, zwart of `#rrggbb`):
+
+```powershell
+python tools\render.py MW-0001 --color oranje
+```
+
+Eén beeld van een los STL-bestand:
+
+```powershell
+python tools\render.py --stl pad\naar\model.stl --out beeld.png
 ```
 
 Het overzicht in `PROJECT_HISTORY.md` opnieuw maken:

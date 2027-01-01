@@ -46,6 +46,15 @@ schattingen van de slicer en geen metingen.
 - Zit de belasting niet dwars op de lagen? Geen scherpe punten of losse kleine delen voor kinderen?
 - Wat niet getest is, staat in de beschrijving.
 
+## Studiorenders: `python tools/render.py <id>`
+
+Berekent vier beelden uit de STL (hero, andere-kant, laag, boven) in `renders/`, zonder AI-beeldgenerator.
+Bekijk ze voor je ze aanbiedt. Handige opties: `--color` (naam of `#rrggbb`), `--view`, `--size`,
+`--samples` en `--rotate 90,0,0` om het model anders neer te zetten. Bestaande beelden blijven staan.
+
+Een render toont de vorm van het model, niet hoe de print eruitziet: geen laaglijnen, naden of
+kleurverschil van filament. Hij telt niet als printfoto en niet als test.
+
 ## 3. Fysiek, door de gebruiker
 
 Testprint, pasvorm en sterkte controleren, en minstens drie foto's van de echte print in `photos/`
